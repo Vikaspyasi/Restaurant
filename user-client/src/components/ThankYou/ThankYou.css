@@ -1,0 +1,30 @@
+.thank-you-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.thank-you-content {
+  text-align: center;
+  color: white;
+}
+
+.check-icon {
+  font-size: 100px;
+  margin-bottom: 30px;
+  filter: drop-shadow(0 10px 30px rgba(0, 0, 0, 0.2));
+}
+
+.thank-you-content h1 {
+  font-size: 32px;
+  margin: 0 0 15px 0;
+  font-weight: 700;
+}
+
+.thank-you-content p {
+  font-size: 16px;
+  opacity: 0.9;
+}

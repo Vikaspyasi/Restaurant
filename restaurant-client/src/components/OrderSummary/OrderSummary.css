@@ -1,0 +1,230 @@
+.order-summary-container {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden; /* ✅ Prevent overflow */
+}
+
+.summary-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.summary-header h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+/* Dropdown Filter */
+.filter-dropdown {
+  position: relative;
+}
+
+.dropdown-trigger {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 15px;
+  background: #f8f9fa;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  color: #2c3e50;
+  min-width: 100px;
+  justify-content: space-between;
+}
+
+.dropdown-trigger:hover {
+  background: #f0f1f3;
+}
+
+.dropdown-icon {
+  font-size: 12px;
+  transition: transform 0.3s;
+}
+
+.dropdown-icon.open {
+  transform: rotate(180deg);
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: calc(100% + 5px);
+  right: 0;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  z-index: 100;
+  min-width: 120px;
+}
+
+.dropdown-item {
+  padding: 10px 15px;
+  font-size: 13px;
+  color: #2c3e50;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.dropdown-item:hover {
+  background: #f8f9fa;
+}
+
+.dropdown-item.active {
+  background: #667eea;
+  color: white;
+}
+
+.dropdown-item:first-child {
+  border-radius: 8px 8px 0 0;
+}
+
+.dropdown-item:last-child {
+  border-radius: 0 0 8px 8px;
+}
+
+.summary-subtitle {
+  margin: 0 0 15px 0;
+  font-size: 12px;
+  color: #95a5a6;
+}
+
+/* ✅ Summary Content - Prevent Overflow */
+.summary-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0; /* ✅ Allow shrinking */
+  overflow: hidden; /* ✅ Contain content */
+}
+
+/* Stats Cards */
+.stats-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 15px;
+  flex-shrink: 0; /* ✅ Don't shrink cards */
+}
+
+.stat-card-mini {
+  background: #f8f9fa;
+  padding: 12px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.stat-card-mini h2 {
+  margin: 0 0 3px 0;
+  font-size: 24px;
+  font-weight: 700;
+  color: #2c3e50;
+}
+
+.stat-card-mini p {
+  margin: 0;
+  font-size: 11px;
+  font-weight: 600;
+  color: #7f8c8d;
+}
+
+/* ✅ Chart Section - Controlled Size */
+.chart-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+  min-height: 0; /* ✅ Allow shrinking */
+  overflow: hidden; /* ✅ Contain content */
+}
+
+.pie-chart-container {
+  flex-shrink: 0;
+  width: 140px;
+  height: 140px;
+}
+
+/* ✅ Legend - Fit Inside Box */
+.chart-legend {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: center;
+  min-width: 0; /* ✅ Allow shrinking */
+  overflow: hidden; /* ✅ Prevent overflow */
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0; /* ✅ Allow shrinking */
+}
+
+.legend-bar {
+  width: 45px;
+  height: 5px;
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+
+.legend-bar.takeaway {
+  background: #95a5a6;
+}
+
+.legend-bar.served {
+  background: #2c3e50;
+}
+
+.legend-bar.dinein {
+  background: #7f8c8d;
+}
+
+.legend-label {
+  font-size: 11px;
+  color: #2c3e50;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  flex: 1;
+  min-width: 0; /* ✅ Allow shrinking */
+}
+
+.legend-value {
+  font-size: 11px;
+  color: #95a5a6;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0; /* ✅ Keep percentage visible */
+}
+
+@media (max-width: 768px) {
+  .stats-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .chart-section {
+    flex-direction: column;
+  }
+
+  .pie-chart-container {
+    width: 160px;
+    height: 160px;
+  }
+
+  .chart-legend {
+    width: 100%;
+  }
+}

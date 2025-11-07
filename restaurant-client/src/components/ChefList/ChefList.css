@@ -1,0 +1,84 @@
+.chef-list-section {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin-top: 20px;
+}
+
+.chef-list-section h3 {
+  margin: 0 0 10px 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.chef-list-section p {
+  margin: 0 0 20px 0;
+  font-size: 13px;
+  color: #7f8c8d;
+}
+
+.chef-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.chef-performance-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+  border-radius: 12px;
+  color: white;
+  position: relative;
+}
+
+.chef-rank {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: rgba(255, 255, 255, 0.3);
+  width: 35px;
+  height: 35px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.chef-performance-card h4 {
+  margin: 0 0 15px 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.chef-order-count {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+}
+
+.chef-order-count h2 {
+  margin: 0;
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.chef-order-count span {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+@media (max-width: 1200px) {
+  .chef-cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .chef-cards-grid {
+    grid-template-columns: 1fr;
+  }
+}
